@@ -1,0 +1,6 @@
+{
+  "name": "ESP32 IoT Project Assistant",
+  "description": "An interactive full-stack helper that plans ESP32 IoT hardware and code solutions, audits circuit connections (checking for shorts/voltage safety), validates Arduino/MicroPython code, and guides Wokwi/VS Code simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
